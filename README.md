@@ -3,7 +3,7 @@
 ## 💫 About Me
 
 🔭 **I'm currently working on:**
-Building full-stack applications with the MERN stack.
+Building full-stack applications with Next.js, TypeScript, and the MERN stack. Currently working as a Junior Developer at ZerobyZero Creatives.
 
 🌱 **I'm currently learning:**
 Sharpening my full-stack development skills and exploring modern web technologies.
@@ -12,10 +12,13 @@ Sharpening my full-stack development skills and exploring modern web technologie
 Open-source projects and interesting full-stack web applications.
 
 💬 **Ask me about:**
-HTML, CSS, JavaScript, React, Node.js, Express.js, MongoDB, or Python.
+HTML, CSS, JavaScript, TypeScript, React, Next.js, Node.js, Express.js, MongoDB, PostgreSQL, payment integrations, or Python.
 
 🌐 **Portfolio:**
 [Visit my Portfolio](https://portfolio-websites-rouge.vercel.app/)
+
+📄 **Resume:**
+[View / Download my Resume](https://github.com/sumirakhatiwoda23/sumirakhatiwoda23/blob/main/resume.pdf)
 
 ---
 
