@@ -1,18 +1,6 @@
 # Hi there 👋 I'm Sumirraa Khatiwoda
 
-## 💫 About Me
 
-🔭 **I'm currently working on:**
-Building full-stack applications with Next.js, TypeScript, and the MERN stack. Currently working as a Junior Developer at ZerobyZero Creatives.
-
-🌱 **I'm currently learning:**
-Sharpening my full-stack development skills and exploring modern web technologies.
-
-🤝 **I'm looking to collaborate on:**
-Open-source projects and interesting full-stack web applications.
-
-💬 **Ask me about:**
-HTML, CSS, JavaScript, TypeScript, React, Next.js, Node.js, Express.js, MongoDB, PostgreSQL, payment integrations, or Python.
 
 🌐 **Portfolio:**
 [Visit my Portfolio](https://portfolio-websites-rouge.vercel.app/)
